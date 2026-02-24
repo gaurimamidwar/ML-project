@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Project Specific
+images/
+labels.txt
+model_weights.pth
+loss_curve.png
+.gitattributes
+
+# IDEs
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+# Core deep learning framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image processing
+Pillow>=9.0.0
+
+# Plotting
+matplotlib>=3.5.0
+
+# Numerical operations
+numpy>=1.23.0
+
+# Optional: progress bars (uncomment if desired)
+# tqdm>=4.64.0
